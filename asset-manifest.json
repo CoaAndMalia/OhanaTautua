@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/OhanaTautua/static/css/main.f855e6bc.css",
-    "main.js": "/OhanaTautua/static/js/main.1f071d7c.js",
+    "main.js": "/OhanaTautua/static/js/main.2fe88bd8.js",
     "static/js/453.d6436231.chunk.js": "/OhanaTautua/static/js/453.d6436231.chunk.js",
     "static/media/logo.svg": "/OhanaTautua/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/OhanaTautua/index.html",
     "main.f855e6bc.css.map": "/OhanaTautua/static/css/main.f855e6bc.css.map",
-    "main.1f071d7c.js.map": "/OhanaTautua/static/js/main.1f071d7c.js.map",
+    "main.2fe88bd8.js.map": "/OhanaTautua/static/js/main.2fe88bd8.js.map",
     "453.d6436231.chunk.js.map": "/OhanaTautua/static/js/453.d6436231.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.1f071d7c.js"
+    "static/js/main.2fe88bd8.js"
   ]
 }
